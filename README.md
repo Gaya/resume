@@ -40,6 +40,13 @@ Subjects: Distributed application development, software architecture and modelin
 
 ## Freelance
 
+### AgXeed ([agxeed.com](https://www.agxeed.com/))
+_**Development**_
+
+Building the new portal TraXwise from the ground up for farmers to manage their fleet, tasks, and plan work that the AgXeed robots can perform.
+
+---
+
 ### Bureau voor Pedagogiek ([bureauvoorpedagogiek.nl](https://www.bureauvoorpedagogiek.nl/))
 _**Health Care Specialist / Teacher and Coach IT(Previously Volunteering)**_
 
