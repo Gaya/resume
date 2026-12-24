@@ -1,35 +1,107 @@
 # Resume - CV - Gaya Kessler
 
-(Full stack) Web Developer. I create web applications, both in the front-end and in the back-end. Specialised in JavaScript, React, Node.js, and TypeScript.
+**Complex problems, simple software.**
 
-My passion is to create the best for the web, always keeping up with the latest in web technologies. This allowed me to work on a lot of different projects, and thus experience what works and what doesn't in various different situations.
+Freelance software developer and hands-on advisor, based in Deurne, near Eindhoven, the Netherlands. I learn your domain, find the simplest solution that works, and build it, from server and API to the interface people use.
 
-_I create simple solutions to complex problems._
-
-Subjects I mainly focus on are JavaScript (and TypeScript), back-end JavaScript using Node.js, front-end development, React, Redux, WebPack, Single Page Applications / Progressive Web Apps, and mobile apps (React Native).
+Professional software developer since 2006, freelancing since 2017.
 
 | Practical info |  |
 | --- | --- |
 | Name | Gaya Kessler |
 | Location | Deurne, The Netherlands |
-| Email | [gaya@theclevernode.com](gaya@theclevernode.com) |
+| Email | [gaya@theclevernode.com](mailto:gaya@theclevernode.com) |
 | Website | [https://theclevernode.com](https://theclevernode.com) |
-| Blog | [https://sauce.gaya.pizza](https://sauce.gaya.pizza) |
+| LinkedIn | [gaya-kessler](https://www.linkedin.com/in/gaya-kessler/) |
 | GitHub | [@Gaya](https://github.com/Gaya) |
+| Blog | [https://sauce.gaya.pizza](https://sauce.gaya.pizza) |
 
-## Skills and interests
+## Who I help
 
-### Skills:
-Software Development, Front-end (and Back-end) Development, Single Page Applications, Progressive Web Apps, Teaching Developers, Mentoring Developers, Continuous Integration / Continuous Deployment, Test Driven Development.
+- **Domain experts and founders without a tech team:** a technical partner who helps shape the idea, makes the right technical choices, builds the product, and stays on to keep improving it.
+- **Tech teams who need a hand:** a hands-on advisor who joins the team, gets to know the domain, simplifies where things have become complex, and builds alongside the developers.
 
-### Technologies:
-JavaScript, React.js, Node.js, TypeScript, WebPack, Git, Docker, AWS, D3.js.
+I prefer long-lasting working relationships over short one-off projects.
 
-### Spoken languages:
+## How I work
+
+1. **Understand:** get to know the domain, and why something needs to be built.
+2. **Simplify:** find the simplest solution that actually works, including what to leave out.
+3. **Build:** build it hands-on, reliable and maintainable: stable, monitorable services and code a team can understand.
+
+I use AI tools (Claude Code) daily to move fast and to make sure projects are properly tested. The judgment about what to build stays mine.
+
+## Skills
+
+Learning new domains quickly, simplifying complex systems, taking over and stabilising existing codebases, technical partnership for founders, full-stack web development (server, API, interface), data visualisation, building stable and monitorable services, teaching and mentoring developers, Test Driven Development, CI/CD.
+
+### Main tools
+TypeScript, JavaScript, React, Node.js, D3. Also: Docker, AWS, Git, React Native.
+
+### Spoken languages
 Dutch (native), English (fluent), Norwegian (B2), German (basic understanding).
 
-### Interests:
-(Heavy & loud) Music, movies and series, (Scotch) whisky, running, cooking, making music.
+### Working together
+Remote preferred; on-site within 30 to 45 minutes of travel from Deurne. Clients anywhere in the world, during Central European working hours. Usually 2 to 4 days per week per client. You always own 100% of what I make for you.
+
+## Client stories
+
+### AgXeed ([agxeed.com](https://www.agxeed.com/))
+_**Autonomous farm robots**_
+
+AgXeed set out to build TraXwise, a portal for farmers to plan and control their autonomous agricultural robots, starting from scratch. The domain was new to me, and some of its concepts were still being worked out by the team. The challenge was making the right technology choices early, before the product had fully taken shape. I helped the team get up to speed and built a foundation designed to last as the product grew.
+
+---
+
+### Intoto ([intoto.io](https://intoto.io))
+_**Making river data understandable**_
+
+Intoto had a wealth of data about Norwegian rivers, but data alone doesn't tell a story. The challenge was making it clear to the governments and other stakeholders who actually use it. I developed maps, screens and graphs that explain the data instead of just showing it.
+
+_Built with React, D3 and Node.js._
+
+---
+
+### Philips ([philips.com](https://philips.com))
+_**Healthcare cloud platform**_
+
+Philips built a platform within its HealthSuite Digital Platform that lets medical staff use powerful computers remotely. In a field like healthcare, with strict rules and quality requirements, the temptation is to over-engineer everything. My focus was keeping both the codebase and the team's way of working as simple as possible, so the platform stayed understandable and maintainable.
+
+_Built with Node.js on AWS._
+
+---
+
+### PackBack ([packback.network](https://www.packback.network/))
+_**Getting a project back on track**_
+
+I joined PackBack as the sole developer, in the role of lead developer, after everyone who had worked on the project had left. My first job was getting it back to a state that could be trusted: I made the services stable and monitorable, so problems became visible and fixable. Then I helped pave the way to a new, much simpler implementation of the same idea.
+
+_Full stack: from server management to the platform's architecture._
+
+## Other clients
+
+- **Graylog** (Hamburg, Germany): React development for the core open source product and the cloud product.
+- **Infowijs** (Amsterdam, The Netherlands): teaching the developers to get more in-depth knowledge of their languages and tools, and improving the development environment across their many micro-services and applications.
+- **Netthandelsgruppen** (Oslo, Norway): figuring out how to build custom dashboards and tooling for the developers of this e-commerce company (webshops like tights.no and comfyballs.no). React, TypeScript and Node.js.
+- **Dekode** (Oslo, Norway): Nisje, a community platform built with React; Synkron, a Node.js service that keeps different e-commerce platforms in sync; React Native apps for the Norwegian government. Also gave company-wide JavaScript and React training, presentations and one-on-one pair programming sessions.
+- **Route42**: in-company training in React and JavaScript, code reviews, and helping the frontend team untangle complex problems in their web app.
+- **Chapter Works**: features for their Node.js application and React front-end, mainly integrating third-party tools.
+
+**Earlier freelance work:** JavaScript and React consultancy for ActuIT, the GUI for the BrewPi brewery controller, a content control panel for Cybox, and code reviews for Alex van Groningen.
+
+## Mentoring
+
+### IT development mentor ([theclevernode.com/mentoring](https://theclevernode.com/mentoring/))
+
+I mentor people from the age of 10 upwards who are curious about technology, including people with autism or ADHD, and people for whom social situations don't come easily. We work on programming, game development, building electronics and soldering, at their own pace and towards their own goals. I'm hired by care organisations, schools and parents, as well as by adults looking for mentorship. Sessions in person (Eindhoven region) or online.
+
+## Side projects
+
+- **[Chord Mage](https://chordmage.com/):** a music theory app I created to explore music theory while learning to play guitar.
+- **[Thyme](https://usethyme.com):** a privacy-first, open-source time tracker with browser extensions.
+- **[Create My Run](https://createmy.run):** generates a running route based on what you like; built while training for the marathon. Only works in the Netherlands.
+- **[Formable](https://getformable.com):** a WYSIWYG-like form builder for adding forms to static websites.
+- **[Sauce](https://sauce.gaya.pizza):** a weblog where I write random, mostly technical, stuff.
 
 ## Education
 
@@ -38,227 +110,34 @@ _Computer Science - Bachelor of Applied Science (B.A.Sc.)_
 
 Subjects: Distributed application development, software architecture and modeling, database design and development, rich web applications.
 
-## Freelance
-
-### AgXeed ([agxeed.com](https://www.agxeed.com/))
-_**Development**_
-
-Building the new portal TraXwise from the ground up for farmers to manage their fleet, tasks, and plan work that the AgXeed robots can perform.
-
----
-
-### Bureau voor Pedagogiek ([bureauvoorpedagogiek.nl](https://www.bureauvoorpedagogiek.nl/))
-_**Health Care Specialist / Teacher and Coach IT(Previously Volunteering)**_
-
-Teaching and coaching kids anything IT related. From programming, game development, to editing videos and more. At a day care / school for kids with autism (and often times ADHD) who can't attend regular school.
-
----
-
-### Chapter Works ([chapter.works](https://www.chapter.works/))
-_**Development**_
-
-Helping the development team implement features in both their Node.js application as well as their React front-end. Mainly focussed on integrating 3th tools into their own application.
-
----
-
-### PackBack ([packback.network](https://www.packback.network/))
-_**Full-stack Development**_
-
-At PackBack I filled the role of lead developer while they were looking for a person to fill a perminent position of the same role. Ranging from server management to cleaning and improving the platform's architecture. This job made use of all the experience and knowledge I posses.
-
----
-
-### Infowijs ([infowijs.nl](https://www.infowijs.nl/))
-_**Teaching and development**_
-
-At Infowijs I help out the team of developers get more comfortable with the tools they are using and get more in-depth knowledge of the programming languages and tools they use. At the same time I am helping out with fixing and improving the development environment across their many micro-services and applications.
-
----
-
-### Netthandelsgruppen ([netthandelsgruppen.no](https://netthandelsgruppen.no/))
-_**Building a dashboard development environment**_
-
-Worked on creating a development environment for the Norwegian e-commerce company Netthandelsgruppen which drives webshops like tights.no and comfyballs.no. Helped figurating out the best course of action to build custom dashboarding tools and environments for the developers to work in. Mainly in React, TypeScript and Node.js.
-
----
-
-### Intoto ([intoto.io](https://intoto.io))
-_**Visualising river data from Norway**_
-
-Created a publically available tool which makes Norwegian river data insightful for governments and other stakeholders. Making maps, charts, and data exploration tools.
-View the project at: [https://app.intoto.io/](https://app.intoto.io/)
-
----
-
-### ActuIT ([actuit.nl](https://www.actuit.nl))
-_**React / JavaScript consultant**_
-
-Answering questions and teaching JavaScript / React concepts. Mostly by joining in bi-weekly meeting with the developers and by email.
-
----
-
-### Graylog ([graylog.com](https://graylog.com))
-_**Cloud project React development**_
-
-Helped build the cloud portion of the Graylog project. Mostly React and frontend work, as well as contributing to the main open source project.
-
----
-
-### Philips ([philips.com](https://philips.com))
-_**HealthSuite Digital Platform - Philips Healthcare**_
-
-Working on a Node.js backend application within the Healthcare department of Philips. Development for a field filled with strict rules and quality requirements. Platform where a lot of AWS's services were utilized.
-
----
-
-### Route42 ([route42.nl](https://route42.nl))
-_**In-company Training, Development of Web App**_
-
-Training employees in the fine art of React, Redux, and JavaScript. Whilst also working and helping out development of their Route42 web app. Doing code-reviews and train the developers in person.
-Main focus is to help speed up and improve the developer's experience for the frontend team. Fixing problems present in the code base and making complex problems easier to digest.
-
----
-
-### Dekode ([dekode.no](https://dekode.no))
-_**Various projects**_
-
-I worked on various things while working for Dekode. Most notably was Nisje, a community platform, built using React and Redux.
-Another project I helped get off the ground was Synkron, a web service which was able to handle large quantities of data and create a smart hub between services. For instance: keeping different e-commerce platforms of customers in sync. Made using Node.js and Molecular. 
-For Dekode I also worked on React Native projects to create apps for the Norwegian government.
-During I gave trainings in JavaScript and React. Through presentations, company wide training and one-on-one pair programming sessions.
-
----
-
-### BrewPi ([brewpi.com](https://www.brewpi.com/))
-_**GUI for a brewery controller**_
-
-BrewPi is a small embedded controller to be used by breweries. It can keep track of and control brewery setups. I was asked to start working on the GUI for their new version of the controller. It is a web interface from which the brewery setup can be controlled. Built using TypeScript, Vue.js, WebPack, Babel.
-
----
-
-### Cybox ([cybox.nl](https://cybox.nl))
-_**Web App Control Panel**_
-
-A control panel for employees to add content for their calendar module for local events. Communicates directly with their API. Built using React, Redux, WebPack.
-
----
-
-### Alex van Groningen ([alexvangroningen.nl](https://alexvangroningen.nl))
-_**Consultancy**_
-
-Performing code-reviews for their server side rendered website using React and Node.js. Also gave insights based on my findings.
-
-## CleverNode projects
-
-### Wreckey's ([wreckeys.com](https://wreckeys.com))
-_**CleverNode side project**_
-
-Where I document my MIDI instrument making efforts. Fully custom and hand-made instruments for controlling synthesizers etc. Also made a tool for people to create their own laser cutting templates converted to CAD formats.
-
----
-
-### Drammit ([dramm.it](https://dramm.it))
-_**CleverNode side project**_
-
-An app to keep track of and rate the whiskies you drink. Currently being redone in more modern technologies and to improve the app's functionalities. A very fun project! Built using React Native, TypeScript, Redux, React Hooks, Node.js, Sequelize, Koa.
-
----
-
-### Thyme ([usethyme.com](https://usethyme.com))
-_**CleverNode side project**_
-
-A privacy first time tracking web application, with various browser extensions. This project is completely open-source. As an alternative to hosted time tracking services. Built using React, Redux, Redux-Observables and Create React App. The service part is made using Node.js and Express.js
-
----
-
-### CreateMy.Run ([createmy.run](https://createmy.run))
-_**CleverNode side project**_
-
-Finds your next running route based on what you like. No more boring same laps, start exploring!
-
----
-
-### Zitkubus.com ([Zitkubus.com](https://zitkubus.com))
-_**CleverNode side project**_
-
-Order your own printed cube to sit on. Created the 3D preview and modification tools as well as the e-commerce site behind it.
-
----
-
-### A/B Testing for WordPress ([abtestingforwordpress.com](https://abtestingforwordpress.com))
-_**CleverNode side project**_
-
-When the new Gutenberg editor for WordPress came out, I wanted to see how well React was integrated with the CMS so I decided to built an A/B testing tool which can be used in the Gutenberg editor. Built using React, WebPack, Babel, WordPress, PHP.
-
----
-
-### Formable ([getformable.com](https://getformable.com))
-_**CleverNode side project**_
-
-WYSIWYG like form builder to integrate forms on static websites. Built using JavaScript, Flow type, React, Redux, WebPack, Babel, Node.js, Express.js, Sequelize
-
-## Previous (Employed) Work Experience
+## Previous (employed) work experience
 
 ### JouwWeb
 _**Lead JavaScript Developer**_
 
 _April 2016 - August 2017 (Eindhoven, The Netherlands)_
 
-Lead JavaScript developer for [JouwWeb](https://www.jouwweb.nl). A WYSIWYG DIY website builder based in the Netherlands. Using a React and Redux stack, but also refactoring and managing older jQuery like legacy code. Experience migrating an old ES5, Grunt, RequireJS project to Webpack, Babel, ES6+.
+Lead JavaScript developer for [JouwWeb](https://www.jouwweb.nl), a WYSIWYG DIY website builder. Built with React and Redux, while refactoring and managing older jQuery-like legacy code. Migrated an old ES5, Grunt and RequireJS project to Webpack, Babel and ES6+.
 
 ---
 
-### Greenhouse Group - BaaS
-_**Lead Frontend Developer**_
+### Greenhouse Group
 
-_December 2015 - March 2016 (Eindhoven, The Netherlands)_
+_April 2015 - March 2016 (Eindhoven, The Netherlands)_
 
-Frontend Engineering of BaaS. Mostly JavaScript. Making sure features get implemented the right way and fixing the overall architecture of the application which was built in Angular. As part of Greenhouse Group.
-
-### Greenhouse Group - Tech
-_**DevOps**_
-
-_September 2015 - December 2015 (Eindhoven, The Netherlands)_
-
-Making sure the development teams can deliver the best without worrying about the underlying service architectures. Responsible for AWS, monitoring, integration, delivery, development and production environments etc.
-
-### Greenhouse Group - Blue Mango Interactive
-_**JavaScript Developer**_
-
-_April 2015 - September 2015 (Eindhoven, The Netherlands)_
-
-Helping Blue Mango deliver top notch software and supporting development teams. Mostly in JavaScript and Python for development. Part of Greenhouse Group.
+- **Lead Frontend Developer, BaaS** (December 2015 - March 2016): making sure features got implemented the right way and fixing the overall architecture of the Angular application.
+- **DevOps, Tech** (September 2015 - December 2015): making sure the development teams could deliver without worrying about the underlying architecture. Responsible for AWS, monitoring, integration, delivery, and development and production environments.
+- **JavaScript Developer, Blue Mango Interactive** (April 2015 - September 2015): supporting development teams, mostly in JavaScript and Python.
 
 ---
 
-### Radish Concepts BV
-_**All-Round Developer**_
+### Earlier roles
 
-_July 2014 - September 2015 (Bladel, The Netherlands)_
+- **Radish Concepts BV**, All-Round Developer (July 2014 - September 2015, Bladel): front-end web development and web applications in JavaScript.
+- **Merchandise.nl**, All-Round Developer (February 2013 - July 2014, Bladel): e-commerce projects and web applications for customizing print orders.
+- **Twisted**, Web Developer (August 2011 - February 2013, Eindhoven): Symphony CMS, XSLT, PHP, SASS, HTML, JavaScript.
+- **Cybox**, Web Developer (November 2006 - August 2011, Boxmeer): PHP, JavaScript, HTML, CSS.
 
-Front-end web development and creating web applications in JavaScript.
+## Interests
 
-### Merchandise.nl
-_**All-Round Developer**_
-
-_February 2013 - July 2014 (Bladel, The Netherlands)_
-
-Making rock 'n roll worthy solutions for Merchandise.nl. Ranging from full blown e-commerce projects to web applications for customizing print orders.
-
----
-
-### Twisted
-_**Web Developer**_
-
-_August 2011 - February 2013 (Eindhoven, The Netherlands)_
-
-Creating for the web. Symphony CMS, XSLT, PHP, SASS, Compass, HTML, JavaScript.
-
----
-
-### Cybox
-_**Web Developer**_
-
-_November 2006 - August 2011 (Boxmeer, The Netherlands)_
-
-Your typical web development. Mainly PHP, JavaScript, HTML, CSS.
+(Heavy & loud) Music, movies and series, (Scotch) whisky, running, cooking, making music.
